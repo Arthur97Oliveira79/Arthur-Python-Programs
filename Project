@@ -1,0 +1,22 @@
+from urllib import response
+name= input("What is your name?")  
+print("Hello", name, "How are you doing today?")
+response = input()
+if response.lower() == "good":
+    print("That's great to hear!")
+else:
+    print("Sorry to hear that. I hope your day gets better!")
+    print("What can i make you feel better?") 
+    print(" I can tell you a joke, give you a compliment, or just chat with you." \
+    " Type joke, compliment, or chat:")
+    response = input()
+    if response.lower() == "joke":  
+        print("Why don't scientists trust atoms? Because they make up everything!")
+    elif response.lower() == "compliment":
+        print("You are an amazing person and you deserve all the happiness in the world!")  
+    elif response.lower() == "chat":
+        print("I'm here to listen. What's on your mind?")           
+    else:
+        print("Sorry, I didn't understand that. But I'm here if you want to talk!")
+        if response.lower() == "good":
+            print("That's great to hear!")  

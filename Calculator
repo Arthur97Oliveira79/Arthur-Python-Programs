@@ -1,0 +1,33 @@
+print("Welcome to Arthurs Calculator!")
+name= input("What is your name?")
+print("Hello", name, "let's do some calculations!")
+num1= float(input("Enter first number:"))
+operation= input("Choose +,-,*,or /:")
+num2= float(input("Enter second number:"))
+if operation=="+":
+    print("The answer is:", num1+num2)
+elif operation=="-":
+    print("The answer is:", num1-num2)
+elif operation=="*":
+    print("The answer is:", num1*num2)
+elif operation=="/":
+    print("The answer is:", num1/num2)
+else:
+    print("Invalid operation selected.")
+print("Want to do another calculation?")
+response= input("Type yes or no:")
+if response.lower() == "yes":
+    num1= float(input("Enter first number:"))
+    operation= input("Choose +,-,*,or /:")
+    num2= float(input("Enter second number:"))
+    if operation=="+":
+        print("The answer is:", num1+num2)
+    elif operation=="-":
+        print("The answer is:", num1-num2)
+    elif operation=="*":
+        print("The answer is:", num1*num2)
+    elif operation=="/":
+        print("The answer is:", num1/num2)
+    else:
+        print("Invalid operation selected.")
+print("Thank you for using Arthurs Calculator, goodbye!")
